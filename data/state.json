@@ -1,17 +1,17 @@
 {
   "VYM": {
     "status": "below",
-    "current_yield": 2.32,
-    "price_usd": 158.55,
+    "current_yield": NaN,
+    "price_usd": NaN,
     "dividend_usd": 3.68,
     "threshold": 3.0,
-    "last_trade_date": "2026-12-21",
+    "last_trade_date": "2026-12-22",
     "last_year": 2026,
     "baseline": {
       "years": 19,
       "yield": 3.0
     },
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "last_notified": "2025-12-22",
     "last_reminded": null,
     "crossed_above_date": null,
@@ -22,17 +22,17 @@
   },
   "HDV": {
     "status": "below",
-    "current_yield": 3.07,
-    "price_usd": 29.71,
+    "current_yield": NaN,
+    "price_usd": NaN,
     "dividend_usd": 0.91,
     "threshold": 3.53,
-    "last_trade_date": "2026-12-21",
+    "last_trade_date": "2026-12-22",
     "last_year": 2026,
     "baseline": {
       "years": 15,
       "yield": 3.53
     },
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "last_notified": "2026-05-01",
     "last_reminded": null,
     "crossed_above_date": null,
@@ -42,18 +42,18 @@
     "last_reminded_price_jpy": null
   },
   "SPYD": {
-    "status": "above",
-    "current_yield": 4.64,
-    "price_usd": 46.69,
+    "status": "below",
+    "current_yield": NaN,
+    "price_usd": NaN,
     "dividend_usd": 2.17,
     "threshold": 4.57,
-    "last_trade_date": "2026-12-21",
+    "last_trade_date": "2026-12-22",
     "last_year": 2026,
     "baseline": {
       "years": 10,
       "yield": 4.57
     },
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "last_notified": "2026-12-22",
     "last_reminded": "2026-12-22",
     "crossed_above_date": "2026-12-22",
@@ -64,17 +64,17 @@
   },
   "SCHD": {
     "status": "below",
-    "current_yield": 3.09,
-    "price_usd": 34.19,
+    "current_yield": NaN,
+    "price_usd": NaN,
     "dividend_usd": 1.06,
     "threshold": 3.52,
-    "last_trade_date": "2026-12-21",
+    "last_trade_date": "2026-12-22",
     "last_year": 2026,
     "baseline": {
       "years": 15,
       "yield": 3.52
     },
-    "last_checked": "2026-12-22",
+    "last_checked": "2026-12-23",
     "last_notified": "2026-01-30",
     "last_reminded": null,
     "crossed_above_date": null,
