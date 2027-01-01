@@ -4,14 +4,14 @@
     "current_yield": NaN,
     "price_usd": NaN,
     "dividend_usd": 3.68,
-    "threshold": 3.0,
-    "last_trade_date": "2026-12-30",
-    "last_year": 2026,
+    "threshold": NaN,
+    "last_trade_date": "2026-12-31",
+    "last_year": 2027,
     "baseline": {
-      "years": 19,
-      "yield": 3.0
+      "years": 20,
+      "yield": NaN
     },
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "last_notified": "2025-12-22",
     "last_reminded": null,
     "crossed_above_date": null,
@@ -25,14 +25,14 @@
     "current_yield": NaN,
     "price_usd": NaN,
     "dividend_usd": 0.91,
-    "threshold": 3.53,
-    "last_trade_date": "2026-12-30",
-    "last_year": 2026,
+    "threshold": NaN,
+    "last_trade_date": "2026-12-31",
+    "last_year": 2027,
     "baseline": {
-      "years": 15,
-      "yield": 3.53
+      "years": 16,
+      "yield": NaN
     },
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "last_notified": "2026-05-01",
     "last_reminded": null,
     "crossed_above_date": null,
@@ -46,14 +46,14 @@
     "current_yield": NaN,
     "price_usd": NaN,
     "dividend_usd": 2.17,
-    "threshold": 4.57,
-    "last_trade_date": "2026-12-30",
-    "last_year": 2026,
+    "threshold": NaN,
+    "last_trade_date": "2026-12-31",
+    "last_year": 2027,
     "baseline": {
-      "years": 10,
-      "yield": 4.57
+      "years": 11,
+      "yield": NaN
     },
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "last_notified": "2026-12-22",
     "last_reminded": "2026-12-22",
     "crossed_above_date": "2026-12-22",
@@ -67,14 +67,14 @@
     "current_yield": NaN,
     "price_usd": NaN,
     "dividend_usd": 1.06,
-    "threshold": 3.52,
-    "last_trade_date": "2026-12-30",
-    "last_year": 2026,
+    "threshold": NaN,
+    "last_trade_date": "2026-12-31",
+    "last_year": 2027,
     "baseline": {
-      "years": 15,
-      "yield": 3.52
+      "years": 16,
+      "yield": NaN
     },
-    "last_checked": "2026-12-31",
+    "last_checked": "2027-01-01",
     "last_notified": "2026-01-30",
     "last_reminded": null,
     "crossed_above_date": null,
